@@ -372,7 +372,7 @@ nav.main-nav a.nav-link{
   font-size:.82rem;
   padding:16px 24px;
   border-radius:0;
-  border-bottom:1px solid rgba(255,255,255,.08);
+  border-bottom:none;
 }
 .nav-item.dropdown{width:100%;}
 .dropdown-toggle{justify-content:space-between;}
@@ -414,4 +414,33 @@ nav.main-nav a.nav-link{
   .reveal{transition:none;opacity:1;transform:none;}
   .scroll-cue .line{animation:none;}
   .product-card{animation:none;opacity:1;transform:none;}
+}
+/* ================= SOLO COMPUTADOR ================= */
+@media (max-width: 768px) {
+
+    /* Oculta el menú desplegable */
+    .dropdown-menu{
+        display: none !important;
+    }
+
+    /* Oculta la flecha al lado de Productos */
+    .dropdown-toggle svg{
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .nav-item.dropdown{
+        width: 100%;
+        text-align: center;
+    }
+
+    .dropdown-toggle{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+
 }
