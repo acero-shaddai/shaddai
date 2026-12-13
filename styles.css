@@ -444,3 +444,16 @@ nav.main-nav a.nav-link{
     }
 
 }
+/* ===== Botón catálogo ===== */
+.catalogo-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 0 0 28px;
+}
+
+.catalogo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  .site-header .cta-btn i { margin-right: 6px; }
+}
